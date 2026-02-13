@@ -46,7 +46,7 @@ export default function ProjectsPage() {
 
         {/* Main Projects */}
         <section className="px-5 sm:px-8 md:px-12 pb-12 sm:pb-16 md:pb-20 max-w-[1200px] mx-auto">
-          <div className="section-label">// 001 — Professional Work</div>
+          <div className="section-label">{"// 001 — Professional Work"}</div>
           <div className="flex flex-col gap-6 sm:gap-8 md:gap-12">
             {mainProjects.map((p, i) => (
               <ProjectCard key={p.title} project={p} index={i} />
@@ -56,7 +56,7 @@ export default function ProjectsPage() {
 
         {/* Side Projects */}
         <section className="px-5 sm:px-8 md:px-12 pt-6 sm:pt-8 md:pt-10 pb-16 sm:pb-20 md:pb-30 max-w-[1200px] mx-auto">
-          <div className="section-label">// 002 — Side Projects</div>
+          <div className="section-label">{"// 002 — Side Projects"}</div>
           <div className="flex flex-col gap-6 sm:gap-8 md:gap-12">
             {sideProjects.map((p, i) => (
               <ProjectCard

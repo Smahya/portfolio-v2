@@ -7,7 +7,7 @@ export default function About() {
       className="px-5 sm:px-8 md:px-12 py-16 sm:py-20 md:py-30 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-20 max-w-[1200px] mx-auto"
     >
       <div>
-        <div className="section-label">// 001 — About</div>
+        <div className="section-label">{"// 001 — About"}</div>
         <h2 className="font-heading font-bold text-[clamp(28px,4vw,52px)] leading-[1.1] text-text-primary mb-8">
           I craft digital
           <br />

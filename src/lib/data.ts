@@ -26,7 +26,7 @@ export const PROJECTS: Project[] = [
   },
   {
     title: "Kwerty",
-    desc: "A public data engine layered with AI. Leverages multiple global open datasets with a clean interactive view to improve decision making.",
+    desc: "A public data engine that leverages multiple global open datasets with a clean interactive view to improve decision making.",
     tech: ["Vue JS", "Vuex", "Vue Router", "Chart.js", "Sass"],
     url: "https://kwerty.io",
     color: "#00CCFF",
